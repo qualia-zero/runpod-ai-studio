@@ -1,7 +1,7 @@
 {
   "name": "runpod-ai-studio",
   "version": "1.0.0",
-  "description": "Elegante Chat-Oberfläche für Runpod-LLMs mit Notfall-Stopp für aktive Instanzen",
+  "description": "Sleek Obsidian dark-theme chat UI for Runpod LLMs with emergency stop for active instances",
   "author": "qualia-zero",
   "license": "GPL-3.0-only",
   "type": "module",
