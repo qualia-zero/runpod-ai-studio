@@ -8,6 +8,8 @@ A sleek, modern chat UI in an Obsidian dark theme for direct interaction with **
 
 Built for smooth token streaming, flexible model usage (Chat mode as well as Completion mode for GGUF/Ollama), and instant shutdown of running pods.
 
+> **Language Note:** The web UI is currently available in **German only** (an English localization may be added in the future).
+
 ---
 
 ## 🌟 Highlights & Features
